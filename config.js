@@ -1,5 +1,6 @@
+
 const config = {
-    AWS_KEY: "AKIAIOSFODNN7EXAMPLE"
+    AWS_KEY: "AKIA1234567890ABCDEF"
 };
 
 module.exports = config;
