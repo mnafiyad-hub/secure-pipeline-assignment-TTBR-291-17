@@ -38,6 +38,7 @@ jobs:
         uses: returntocorp/semgrep-action@v1
         env:
           SEMGREP_RULES: p/security-audit
+
   checkov:
     name: Checkov IaC Scan
     runs-on: ubuntu-latest
@@ -51,6 +52,7 @@ jobs:
         with:
           directory: terraform
           framework: terraform
+
   trivy:
     name: Trivy Filesystem Scan
     runs-on: ubuntu-latest
@@ -60,7 +62,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run Trivy vulnerability scanner
-       uses: aquasecurity/trivy-action@v0.36.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: fs
           scan-ref: .
