@@ -1,5 +1,4 @@
+const testExpression = "1 + 1";
+const result = eval(testExpression);
 
-const userInput = window.location.hash;
-
-const output = document.getElementById("output");
-output.innerHTML = userInput;
+console.log(result);
