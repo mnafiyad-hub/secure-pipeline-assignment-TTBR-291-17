@@ -1,0 +1,18 @@
+
+security:
+  gates:
+    hard:
+      severity:
+        - CRITICAL
+      action: fail
+
+    soft:
+      severity:
+        - MEDIUM
+        - LOW
+      action: warn
+
+  exceptions:
+    - id: CVE-2024-0000
+      reason: Temporary exception for this assignment.
+      expires: 2027-01-17
