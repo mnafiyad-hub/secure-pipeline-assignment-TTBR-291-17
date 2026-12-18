@@ -1,0 +1,7 @@
+rules:
+  - id: detect-eval-use
+    pattern: eval($X)
+    message: Avoid using eval() because it can execute unsafe code.
+    languages:
+      - javascript
+    severity: WARNING

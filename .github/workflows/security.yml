@@ -34,10 +34,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      
       - name: Run Semgrep
         uses: returntocorp/semgrep-action@v1
         env:
           SEMGREP_RULES: p/security-audit
+
+      - name: Install Semgrep CLI
+        run: python -m pip install semgrep
+
+      - name: Run Custom Semgrep Rule
+        run: semgrep scan --config semgrep-rules.yml --error .
+        
 
   checkov:
     name: Checkov IaC Scan
