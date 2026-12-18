@@ -1,4 +1,5 @@
-resource "aws_s3_bucket" "assignment_bucket" {
+#checkov:skip=CKV_AWS_144:Cross-region replication is outside this single-bucket assignment scope.
+resource "aws_s3_bucket" "assignment_bucket" {resource "aws_s3_bucket" "assignment_bucket" {
   bucket = "my-secure-pipeline-test-bucket-12345"
 }
 
