@@ -18,3 +18,17 @@ resource "aws_s3_bucket_versioning" "assignment_bucket_versioning" {
     status = "Enabled"
   }
 }
+resource "aws_s3_bucket_lifecycle_configuration" "assignment_bucket_lifecycle" {
+  bucket = aws_s3_bucket.assignment_bucket.id
+
+  rule {
+    id     = "expire-old-objects"
+    status = "Enabled"
+
+    filter {}
+
+    expiration {
+      days = 365
+    }
+  }
+}
