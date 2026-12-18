@@ -1,4 +1,4 @@
 const testExpression = "1 + 1";
-const result = eval(testExpression);
+const result = Number(testExpression);
 
 console.log(result);
