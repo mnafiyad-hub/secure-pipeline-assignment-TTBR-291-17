@@ -64,7 +64,7 @@ jobs:
           framework: terraform
 
   trivy-hard-gate:
-    name: Trivy Critical Security Gate
+    name: Trivy High and Critical Security Gate
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -74,7 +74,7 @@ jobs:
         with:
           scan-type: fs
           scan-ref: .
-          severity: CRITICAL
+          severity: HIGH,CRITICAL
           ignore-unfixed: true
           exit-code: '1'
 
