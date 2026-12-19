@@ -1,0 +1,17 @@
+security:
+  gates:
+    hard:
+      severity:
+        - CRITICAL
+      action: fail
+
+    soft:
+      severity:
+        - MEDIUM
+        - LOW
+      action: warn
+
+  exceptions:
+    - id: CVE-2021-23337
+      reason: Temporary educational exception for the Lodash dependency.
+      expires: 2027-01-18
